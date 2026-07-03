@@ -1,0 +1,385 @@
+state,gdp_state_series_type,date,gdp_state_value,year,month
+Johor,growth,2015-01-01,,2015,1
+Kedah,growth,2015-01-01,,2015,1
+Kelantan,growth,2015-01-01,,2015,1
+Melaka,growth,2015-01-01,,2015,1
+Negeri Sembilan,growth,2015-01-01,,2015,1
+Pahang,growth,2015-01-01,,2015,1
+Pulau Pinang,growth,2015-01-01,,2015,1
+Perak,growth,2015-01-01,,2015,1
+Perlis,growth,2015-01-01,,2015,1
+Selangor,growth,2015-01-01,,2015,1
+Terengganu,growth,2015-01-01,,2015,1
+Sabah,growth,2015-01-01,,2015,1
+Sarawak,growth,2015-01-01,,2015,1
+W.P. Kuala Lumpur,growth,2015-01-01,,2015,1
+W.P. Labuan,growth,2015-01-01,,2015,1
+Supra,growth,2015-01-01,,2015,1
+Johor,contribution,2015-01-01,9.346,2015,1
+Kedah,contribution,2015-01-01,3.36,2015,1
+Kelantan,contribution,2015-01-01,1.819,2015,1
+Melaka,contribution,2015-01-01,3.065,2015,1
+Negeri Sembilan,contribution,2015-01-01,3.414,2015,1
+Pahang,contribution,2015-01-01,4.202,2015,1
+Pulau Pinang,contribution,2015-01-01,6.64,2015,1
+Perak,contribution,2015-01-01,5.368,2015,1
+Perlis,contribution,2015-01-01,0.455,2015,1
+Selangor,contribution,2015-01-01,22.841,2015,1
+Terengganu,contribution,2015-01-01,2.645,2015,1
+Sabah,contribution,2015-01-01,6.268,2015,1
+Sarawak,contribution,2015-01-01,10.331,2015,1
+W.P. Kuala Lumpur,contribution,2015-01-01,15.367,2015,1
+W.P. Labuan,contribution,2015-01-01,0.51,2015,1
+Supra,contribution,2015-01-01,4.369,2015,1
+Johor,level,2015-01-01,110002.221,2015,1
+Kedah,level,2015-01-01,39549.581,2015,1
+Kelantan,level,2015-01-01,21407.736,2015,1
+Melaka,level,2015-01-01,36077.257,2015,1
+Negeri Sembilan,level,2015-01-01,40185.677,2015,1
+Pahang,level,2015-01-01,49449.712,2015,1
+Pulau Pinang,level,2015-01-01,78146.215,2015,1
+Perak,level,2015-01-01,63175.555,2015,1
+Perlis,level,2015-01-01,5352.875,2015,1
+Selangor,level,2015-01-01,268824.995,2015,1
+Terengganu,level,2015-01-01,31124.445,2015,1
+Sabah,level,2015-01-01,73776.128,2015,1
+Sarawak,level,2015-01-01,121585.277,2015,1
+W.P. Kuala Lumpur,level,2015-01-01,180864.541,2015,1
+W.P. Labuan,level,2015-01-01,5999.225,2015,1
+Supra,level,2015-01-01,51419.75,2015,1
+Johor,growth,2016-01-01,6.073,2016,1
+Kedah,growth,2016-01-01,4.061,2016,1
+Kelantan,growth,2016-01-01,4.989,2016,1
+Melaka,growth,2016-01-01,4.533,2016,1
+Negeri Sembilan,growth,2016-01-01,3.946,2016,1
+Pahang,growth,2016-01-01,2.883,2016,1
+Pulau Pinang,growth,2016-01-01,5.563,2016,1
+Perak,growth,2016-01-01,4.405,2016,1
+Perlis,growth,2016-01-01,4.048,2016,1
+Selangor,growth,2016-01-01,4.841,2016,1
+Terengganu,growth,2016-01-01,3.241,2016,1
+Sabah,growth,2016-01-01,5.072,2016,1
+Sarawak,growth,2016-01-01,2.408,2016,1
+W.P. Kuala Lumpur,growth,2016-01-01,5.958,2016,1
+W.P. Labuan,growth,2016-01-01,6.881,2016,1
+Supra,growth,2016-01-01,-1.667,2016,1
+Johor,contribution,2016-01-01,9.492,2016,1
+Kedah,contribution,2016-01-01,3.348,2016,1
+Kelantan,contribution,2016-01-01,1.828,2016,1
+Melaka,contribution,2016-01-01,3.068,2016,1
+Negeri Sembilan,contribution,2016-01-01,3.398,2016,1
+Pahang,contribution,2016-01-01,4.139,2016,1
+Pulau Pinang,contribution,2016-01-01,6.711,2016,1
+Perak,contribution,2016-01-01,5.365,2016,1
+Perlis,contribution,2016-01-01,0.453,2016,1
+Selangor,contribution,2016-01-01,22.927,2016,1
+Terengganu,contribution,2016-01-01,2.614,2016,1
+Sabah,contribution,2016-01-01,6.306,2016,1
+Sarawak,contribution,2016-01-01,10.129,2016,1
+W.P. Kuala Lumpur,contribution,2016-01-01,15.589,2016,1
+W.P. Labuan,contribution,2016-01-01,0.522,2016,1
+Supra,contribution,2016-01-01,4.113,2016,1
+Johor,level,2016-01-01,116682.227,2016,1
+Kedah,level,2016-01-01,41155.715,2016,1
+Kelantan,level,2016-01-01,22475.73,2016,1
+Melaka,level,2016-01-01,37712.736,2016,1
+Negeri Sembilan,level,2016-01-01,41771.246,2016,1
+Pahang,level,2016-01-01,50875.222,2016,1
+Pulau Pinang,level,2016-01-01,82493.279,2016,1
+Perak,level,2016-01-01,65958.409,2016,1
+Perlis,level,2016-01-01,5569.584,2016,1
+Selangor,level,2016-01-01,281838.865,2016,1
+Terengganu,level,2016-01-01,32133.081,2016,1
+Sabah,level,2016-01-01,77518.046,2016,1
+Sarawak,level,2016-01-01,124512.946,2016,1
+W.P. Kuala Lumpur,level,2016-01-01,191640.985,2016,1
+W.P. Labuan,level,2016-01-01,6412.031,2016,1
+Supra,level,2016-01-01,50562.395,2016,1
+Johor,growth,2017-01-01,5.896,2017,1
+Kedah,growth,2017-01-01,4.643,2017,1
+Kelantan,growth,2017-01-01,4.562,2017,1
+Melaka,growth,2017-01-01,8.266,2017,1
+Negeri Sembilan,growth,2017-01-01,4.894,2017,1
+Pahang,growth,2017-01-01,7.304,2017,1
+Pulau Pinang,growth,2017-01-01,5.182,2017,1
+Perak,growth,2017-01-01,5.122,2017,1
+Perlis,growth,2017-01-01,2.245,2017,1
+Selangor,growth,2017-01-01,7.22,2017,1
+Terengganu,growth,2017-01-01,5.743,2017,1
+Sabah,growth,2017-01-01,8.095,2017,1
+Sarawak,growth,2017-01-01,4.542,2017,1
+W.P. Kuala Lumpur,growth,2017-01-01,7.584,2017,1
+W.P. Labuan,growth,2017-01-01,5.892,2017,1
+Supra,growth,2017-01-01,-8.011,2017,1
+Johor,contribution,2017-01-01,9.499,2017,1
+Kedah,contribution,2017-01-01,3.311,2017,1
+Kelantan,contribution,2017-01-01,1.807,2017,1
+Melaka,contribution,2017-01-01,3.139,2017,1
+Negeri Sembilan,contribution,2017-01-01,3.368,2017,1
+Pahang,contribution,2017-01-01,4.197,2017,1
+Pulau Pinang,contribution,2017-01-01,6.671,2017,1
+Perak,contribution,2017-01-01,5.33,2017,1
+Perlis,contribution,2017-01-01,0.438,2017,1
+Selangor,contribution,2017-01-01,23.231,2017,1
+Terengganu,contribution,2017-01-01,2.612,2017,1
+Sabah,contribution,2017-01-01,6.442,2017,1
+Sarawak,contribution,2017-01-01,10.007,2017,1
+W.P. Kuala Lumpur,contribution,2017-01-01,15.85,2017,1
+W.P. Labuan,contribution,2017-01-01,0.522,2017,1
+Supra,contribution,2017-01-01,3.576,2017,1
+Johor,level,2017-01-01,123561.327,2017,1
+Kedah,level,2017-01-01,43066.583,2017,1
+Kelantan,level,2017-01-01,23501.175,2017,1
+Melaka,level,2017-01-01,40829.986,2017,1
+Negeri Sembilan,level,2017-01-01,43815.729,2017,1
+Pahang,level,2017-01-01,54591.139,2017,1
+Pulau Pinang,level,2017-01-01,86767.823,2017,1
+Perak,level,2017-01-01,69336.571,2017,1
+Perlis,level,2017-01-01,5694.648,2017,1
+Selangor,level,2017-01-01,302186.45,2017,1
+Terengganu,level,2017-01-01,33978.557,2017,1
+Sabah,level,2017-01-01,83793.257,2017,1
+Sarawak,level,2017-01-01,130168.608,2017,1
+W.P. Kuala Lumpur,level,2017-01-01,206175.307,2017,1
+W.P. Labuan,level,2017-01-01,6789.806,2017,1
+Supra,level,2017-01-01,46512.054,2017,1
+Johor,growth,2018-01-01,5.685,2018,1
+Kedah,growth,2018-01-01,4.034,2018,1
+Kelantan,growth,2018-01-01,2.73,2018,1
+Melaka,growth,2018-01-01,3.786,2018,1
+Negeri Sembilan,growth,2018-01-01,4.287,2018,1
+Pahang,growth,2018-01-01,3.112,2018,1
+Pulau Pinang,growth,2018-01-01,5.148,2018,1
+Perak,growth,2018-01-01,5.328,2018,1
+Perlis,growth,2018-01-01,3.349,2018,1
+Selangor,growth,2018-01-01,6.959,2018,1
+Terengganu,growth,2018-01-01,2.53,2018,1
+Sabah,growth,2018-01-01,1.454,2018,1
+Sarawak,growth,2018-01-01,2.183,2018,1
+W.P. Kuala Lumpur,growth,2018-01-01,6.879,2018,1
+W.P. Labuan,growth,2018-01-01,6.703,2018,1
+Supra,growth,2018-01-01,-1.005,2018,1
+Johor,contribution,2018-01-01,9.575,2018,1
+Kedah,contribution,2018-01-01,3.285,2018,1
+Kelantan,contribution,2018-01-01,1.77,2018,1
+Melaka,contribution,2018-01-01,3.107,2018,1
+Negeri Sembilan,contribution,2018-01-01,3.351,2018,1
+Pahang,contribution,2018-01-01,4.128,2018,1
+Pulau Pinang,contribution,2018-01-01,6.69,2018,1
+Perak,contribution,2018-01-01,5.355,2018,1
+Perlis,contribution,2018-01-01,0.432,2018,1
+Selangor,contribution,2018-01-01,23.7,2018,1
+Terengganu,contribution,2018-01-01,2.555,2018,1
+Sabah,contribution,2018-01-01,6.234,2018,1
+Sarawak,contribution,2018-01-01,9.753,2018,1
+W.P. Kuala Lumpur,contribution,2018-01-01,16.158,2018,1
+W.P. Labuan,contribution,2018-01-01,0.531,2018,1
+Supra,contribution,2018-01-01,3.376,2018,1
+Johor,level,2018-01-01,130585.945,2018,1
+Kedah,level,2018-01-01,44803.83,2018,1
+Kelantan,level,2018-01-01,24142.691,2018,1
+Melaka,level,2018-01-01,42375.671,2018,1
+Negeri Sembilan,level,2018-01-01,45694.04,2018,1
+Pahang,level,2018-01-01,56289.94,2018,1
+Pulau Pinang,level,2018-01-01,91234.235,2018,1
+Perak,level,2018-01-01,73030.81,2018,1
+Perlis,level,2018-01-01,5885.364,2018,1
+Selangor,level,2018-01-01,323215.439,2018,1
+Terengganu,level,2018-01-01,34838.208,2018,1
+Sabah,level,2018-01-01,85012.016,2018,1
+Sarawak,level,2018-01-01,133009.823,2018,1
+W.P. Kuala Lumpur,level,2018-01-01,220358.974,2018,1
+W.P. Labuan,level,2018-01-01,7244.941,2018,1
+Supra,level,2018-01-01,46044.467,2018,1
+Johor,growth,2019-01-01,2.787,2019,1
+Kedah,growth,2019-01-01,4.547,2019,1
+Kelantan,growth,2019-01-01,5.536,2019,1
+Melaka,growth,2019-01-01,2.85,2019,1
+Negeri Sembilan,growth,2019-01-01,5.12,2019,1
+Pahang,growth,2019-01-01,3.81,2019,1
+Pulau Pinang,growth,2019-01-01,3.739,2019,1
+Perak,growth,2019-01-01,4.056,2019,1
+Perlis,growth,2019-01-01,4.519,2019,1
+Selangor,growth,2019-01-01,6.743,2019,1
+Terengganu,growth,2019-01-01,3.336,2019,1
+Sabah,growth,2019-01-01,0.741,2019,1
+Sarawak,growth,2019-01-01,2.819,2019,1
+W.P. Kuala Lumpur,growth,2019-01-01,6.097,2019,1
+W.P. Labuan,growth,2019-01-01,5.222,2019,1
+Supra,growth,2019-01-01,-0.665,2019,1
+Johor,contribution,2019-01-01,9.426,2019,1
+Kedah,contribution,2019-01-01,3.29,2019,1
+Kelantan,contribution,2019-01-01,1.789,2019,1
+Melaka,contribution,2019-01-01,3.061,2019,1
+Negeri Sembilan,contribution,2019-01-01,3.373,2019,1
+Pahang,contribution,2019-01-01,4.104,2019,1
+Pulau Pinang,contribution,2019-01-01,6.647,2019,1
+Perak,contribution,2019-01-01,5.337,2019,1
+Perlis,contribution,2019-01-01,0.432,2019,1
+Selangor,contribution,2019-01-01,24.229,2019,1
+Terengganu,contribution,2019-01-01,2.528,2019,1
+Sabah,contribution,2019-01-01,6.014,2019,1
+Sarawak,contribution,2019-01-01,9.604,2019,1
+W.P. Kuala Lumpur,contribution,2019-01-01,16.419,2019,1
+W.P. Labuan,contribution,2019-01-01,0.535,2019,1
+Supra,contribution,2019-01-01,3.212,2019,1
+Johor,level,2019-01-01,134225.938,2019,1
+Kedah,level,2019-01-01,46841.199,2019,1
+Kelantan,level,2019-01-01,25479.178,2019,1
+Melaka,level,2019-01-01,43583.397,2019,1
+Negeri Sembilan,level,2019-01-01,48033.554,2019,1
+Pahang,level,2019-01-01,58434.372,2019,1
+Pulau Pinang,level,2019-01-01,94645.352,2019,1
+Perak,level,2019-01-01,75992.708,2019,1
+Perlis,level,2019-01-01,6151.334,2019,1
+Selangor,level,2019-01-01,345008.461,2019,1
+Terengganu,level,2019-01-01,36000.52,2019,1
+Sabah,level,2019-01-01,85641.69,2019,1
+Sarawak,level,2019-01-01,136759.184,2019,1
+W.P. Kuala Lumpur,level,2019-01-01,233793.693,2019,1
+W.P. Labuan,level,2019-01-01,7623.268,2019,1
+Supra,level,2019-01-01,45738.116,2019,1
+Johor,growth,2020-01-01,-4.584,2020,1
+Kedah,growth,2020-01-01,-1.705,2020,1
+Kelantan,growth,2020-01-01,-1.144,2020,1
+Melaka,growth,2020-01-01,-5.858,2020,1
+Negeri Sembilan,growth,2020-01-01,-3.534,2020,1
+Pahang,growth,2020-01-01,-6.073,2020,1
+Pulau Pinang,growth,2020-01-01,-2.065,2020,1
+Perak,growth,2020-01-01,-2.275,2020,1
+Perlis,growth,2020-01-01,-5.954,2020,1
+Selangor,growth,2020-01-01,-5.276,2020,1
+Terengganu,growth,2020-01-01,-5.573,2020,1
+Sabah,growth,2020-01-01,-9.11,2020,1
+Sarawak,growth,2020-01-01,-6.729,2020,1
+W.P. Kuala Lumpur,growth,2020-01-01,-6.992,2020,1
+W.P. Labuan,growth,2020-01-01,-0.13,2020,1
+Supra,growth,2020-01-01,-11.021,2020,1
+Johor,contribution,2020-01-01,9.513,2020,1
+Kedah,contribution,2020-01-01,3.42,2020,1
+Kelantan,contribution,2020-01-01,1.871,2020,1
+Melaka,contribution,2020-01-01,3.048,2020,1
+Negeri Sembilan,contribution,2020-01-01,3.442,2020,1
+Pahang,contribution,2020-01-01,4.077,2020,1
+Pulau Pinang,contribution,2020-01-01,6.885,2020,1
+Perak,contribution,2020-01-01,5.516,2020,1
+Perlis,contribution,2020-01-01,0.43,2020,1
+Selangor,contribution,2020-01-01,24.275,2020,1
+Terengganu,contribution,2020-01-01,2.525,2020,1
+Sabah,contribution,2020-01-01,5.782,2020,1
+Sarawak,contribution,2020-01-01,9.475,2020,1
+W.P. Kuala Lumpur,contribution,2020-01-01,16.152,2020,1
+W.P. Labuan,contribution,2020-01-01,0.566,2020,1
+Supra,contribution,2020-01-01,3.023,2020,1
+Johor,level,2020-01-01,128073.564,2020,1
+Kedah,level,2020-01-01,46042.458,2020,1
+Kelantan,level,2020-01-01,25187.708,2020,1
+Melaka,level,2020-01-01,41030.449,2020,1
+Negeri Sembilan,level,2020-01-01,46336.101,2020,1
+Pahang,level,2020-01-01,54885.462,2020,1
+Pulau Pinang,level,2020-01-01,92690.682,2020,1
+Perak,level,2020-01-01,74263.987,2020,1
+Perlis,level,2020-01-01,5785.067,2020,1
+Selangor,level,2020-01-01,326805.3,2020,1
+Terengganu,level,2020-01-01,33994.032,2020,1
+Sabah,level,2020-01-01,77840.052,2020,1
+Sarawak,level,2020-01-01,127556.288,2020,1
+W.P. Kuala Lumpur,level,2020-01-01,217447.043,2020,1
+W.P. Labuan,level,2020-01-01,7613.361,2020,1
+Supra,level,2020-01-01,40697.536,2020,1
+Johor,growth,2021-01-01,2.521,2021,1
+Kedah,growth,2021-01-01,3.19,2021,1
+Kelantan,growth,2021-01-01,2.42,2021,1
+Melaka,growth,2021-01-01,2.119,2021,1
+Negeri Sembilan,growth,2021-01-01,3.123,2021,1
+Pahang,growth,2021-01-01,0.943,2021,1
+Pulau Pinang,growth,2021-01-01,6.926,2021,1
+Perak,growth,2021-01-01,3.581,2021,1
+Perlis,growth,2021-01-01,1.431,2021,1
+Selangor,growth,2021-01-01,5.256,2021,1
+Terengganu,growth,2021-01-01,3.66,2021,1
+Sabah,growth,2021-01-01,1.489,2021,1
+Sarawak,growth,2021-01-01,3.149,2021,1
+W.P. Kuala Lumpur,growth,2021-01-01,1.039,2021,1
+W.P. Labuan,growth,2021-01-01,0.482,2021,1
+Supra,growth,2021-01-01,2.944,2021,1
+Johor,contribution,2021-01-01,9.442,2021,1
+Kedah,contribution,2021-01-01,3.416,2021,1
+Kelantan,contribution,2021-01-01,1.855,2021,1
+Melaka,contribution,2021-01-01,3.013,2021,1
+Negeri Sembilan,contribution,2021-01-01,3.436,2021,1
+Pahang,contribution,2021-01-01,3.984,2021,1
+Pulau Pinang,contribution,2021-01-01,7.127,2021,1
+Perak,contribution,2021-01-01,5.531,2021,1
+Perlis,contribution,2021-01-01,0.422,2021,1
+Selangor,contribution,2021-01-01,24.736,2021,1
+Terengganu,contribution,2021-01-01,2.534,2021,1
+Sabah,contribution,2021-01-01,5.681,2021,1
+Sarawak,contribution,2021-01-01,9.461,2021,1
+W.P. Kuala Lumpur,contribution,2021-01-01,15.799,2021,1
+W.P. Labuan,contribution,2021-01-01,0.55,2021,1
+Supra,contribution,2021-01-01,3.013,2021,1
+Johor,level,2021-01-01,131302.883,2021,1
+Kedah,level,2021-01-01,47511.169,2021,1
+Kelantan,level,2021-01-01,25797.322,2021,1
+Melaka,level,2021-01-01,41899.763,2021,1
+Negeri Sembilan,level,2021-01-01,47783.184,2021,1
+Pahang,level,2021-01-01,55402.966,2021,1
+Pulau Pinang,level,2021-01-01,99110.896,2021,1
+Perak,level,2021-01-01,76923.188,2021,1
+Perlis,level,2021-01-01,5867.852,2021,1
+Selangor,level,2021-01-01,343983.16,2021,1
+Terengganu,level,2021-01-01,35238.363,2021,1
+Sabah,level,2021-01-01,78998.71,2021,1
+Sarawak,level,2021-01-01,131572.456,2021,1
+W.P. Kuala Lumpur,level,2021-01-01,219705.942,2021,1
+W.P. Labuan,level,2021-01-01,7650.084,2021,1
+Supra,level,2021-01-01,41895.612,2021,1
+Johor,growth,2022-01-01,8.189,2022,1
+Kedah,growth,2022-01-01,7.21,2022,1
+Kelantan,growth,2022-01-01,4.25,2022,1
+Melaka,growth,2022-01-01,8.564,2022,1
+Negeri Sembilan,growth,2022-01-01,6.396,2022,1
+Pahang,growth,2022-01-01,10.816,2022,1
+Pulau Pinang,growth,2022-01-01,13.132,2022,1
+Perak,growth,2022-01-01,4.277,2022,1
+Perlis,growth,2022-01-01,5.664,2022,1
+Selangor,growth,2022-01-01,11.886,2022,1
+Terengganu,growth,2022-01-01,5.877,2022,1
+Sabah,growth,2022-01-01,3.712,2022,1
+Sarawak,growth,2022-01-01,6.527,2022,1
+W.P. Kuala Lumpur,growth,2022-01-01,9.151,2022,1
+W.P. Labuan,growth,2022-01-01,3.968,2022,1
+Supra,growth,2022-01-01,2.049,2022,1
+Johor,contribution,2022-01-01,9.401,2022,1
+Kedah,contribution,2022-01-01,3.371,2022,1
+Kelantan,contribution,2022-01-01,1.779,2022,1
+Melaka,contribution,2022-01-01,3.011,2022,1
+Negeri Sembilan,contribution,2022-01-01,3.365,2022,1
+Pahang,contribution,2022-01-01,4.063,2022,1
+Pulau Pinang,contribution,2022-01-01,7.42,2022,1
+Perak,contribution,2022-01-01,5.309,2022,1
+Perlis,contribution,2022-01-01,0.41,2022,1
+Selangor,contribution,2022-01-01,25.472,2022,1
+Terengganu,contribution,2022-01-01,2.469,2022,1
+Sabah,contribution,2022-01-01,5.423,2022,1
+Sarawak,contribution,2022-01-01,9.276,2022,1
+W.P. Kuala Lumpur,contribution,2022-01-01,15.872,2022,1
+W.P. Labuan,contribution,2022-01-01,0.526,2022,1
+Supra,contribution,2022-01-01,2.83,2022,1
+Johor,level,2022-01-01,142055.552,2022,1
+Kedah,level,2022-01-01,50936.554,2022,1
+Kelantan,level,2022-01-01,26893.758,2022,1
+Melaka,level,2022-01-01,45488.012,2022,1
+Negeri Sembilan,level,2022-01-01,50839.516,2022,1
+Pahang,level,2022-01-01,61395.316,2022,1
+Pulau Pinang,level,2022-01-01,112126.155,2022,1
+Perak,level,2022-01-01,80213.313,2022,1
+Perlis,level,2022-01-01,6200.193,2022,1
+Selangor,level,2022-01-01,384870.733,2022,1
+Terengganu,level,2022-01-01,37309.181,2022,1
+Sabah,level,2022-01-01,81931.187,2022,1
+Sarawak,level,2022-01-01,140160.534,2022,1
+W.P. Kuala Lumpur,level,2022-01-01,239811.448,2022,1
+W.P. Labuan,level,2022-01-01,7953.676,2022,1
+Supra,level,2022-01-01,42753.878,2022,1
